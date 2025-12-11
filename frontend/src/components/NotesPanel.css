@@ -1,0 +1,75 @@
+.notes-panel .panel-content {
+  padding: 1.5rem;
+}
+
+.notes-chunk .chunk-content {
+  line-height: 1.8;
+}
+
+/* Markdown styling for RTL */
+.notes-chunk .chunk-content h1,
+.notes-chunk .chunk-content h2,
+.notes-chunk .chunk-content h3,
+.notes-chunk .chunk-content h4,
+.notes-chunk .chunk-content h5,
+.notes-chunk .chunk-content h6 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.notes-chunk .chunk-content h1 { font-size: 1.75rem; }
+.notes-chunk .chunk-content h2 { font-size: 1.5rem; }
+.notes-chunk .chunk-content h3 { font-size: 1.25rem; }
+
+.notes-chunk .chunk-content p {
+  margin-bottom: 1rem;
+}
+
+.notes-chunk .chunk-content ul,
+.notes-chunk .chunk-content ol {
+  margin-right: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.notes-chunk .chunk-content li {
+  margin-bottom: 0.5rem;
+}
+
+.notes-chunk .chunk-content code {
+  background-color: #f4f4f4;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.notes-chunk .chunk-content pre {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.notes-chunk .chunk-content pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.notes-chunk .chunk-content blockquote {
+  border-right: 4px solid var(--primary);
+  padding-right: 1rem;
+  margin: 1rem 0;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.notes-chunk .chunk-content strong {
+  font-weight: 600;
+}
+
+.notes-chunk .chunk-content em {
+  font-style: italic;
+}
+
